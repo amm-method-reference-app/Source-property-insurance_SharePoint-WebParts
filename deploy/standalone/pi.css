@@ -1,0 +1,30 @@
+/* Stylesheet for the Property Insurance web parts. Plain CSS 2.1; no scripts, no external fonts or images. */
+body { font-family: Verdana, Arial, sans-serif; font-size: 12px; color: #1b1b1b; margin: 0; background: #f4f5f7; }
+#pi-banner { background: #1f3a5f; color: #fff; padding: 6px 12px; font-weight: bold; }
+#pi-layout { width: 100%; }
+#pi-side { float: left; width: 190px; padding: 8px; }
+#pi-main { margin-left: 210px; padding: 8px; }
+.pi-part { background: #fff; border: 1px solid #c9ced6; padding: 8px 10px; margin-bottom: 10px; }
+.pi-h { margin: 0 0 6px 0; font-size: 13px; color: #1f3a5f; }
+.pi-nav { list-style: none; margin: 0; padding: 0; }
+.pi-nav li { margin: 0; }
+.pi-nav a { display: block; padding: 4px 6px; color: #1f3a5f; text-decoration: none; }
+.pi-nav a:hover, .pi-nav a:focus { background: #e3e9f2; }
+.pi-nav li.pi-on a { background: #1f3a5f; color: #fff; }
+.pi-note { color: #5a5f69; font-style: italic; }
+.pi-ok { background: #e6f4ea; border: 1px solid #1e7a3c; padding: 4px 8px; margin: 4px 0; }
+.pi-error { background: #fdecea; border: 1px solid #b3261e; padding: 4px 8px; margin: 4px 0; }
+.pi-empty { color: #5a5f69; font-style: italic; }
+.pi-table { border-collapse: collapse; margin: 4px 0 8px 0; }
+.pi-table th, .pi-table td { border: 1px solid #c9ced6; padding: 3px 6px; text-align: left; vertical-align: top; }
+.pi-table th { background: #e3e9f2; }
+.pi-pairs th { text-align: left; padding: 2px 12px 2px 0; font-weight: normal; color: #5a5f69; }
+.pi-fs { border: 1px solid #c9ced6; margin: 8px 0; padding: 6px 8px; }
+.pi-fs legend { font-weight: bold; color: #1f3a5f; }
+.pi-f { margin: 3px 0; }
+.pi-f label { display: inline-block; min-width: 190px; }
+.pi-letter { background: #fafafa; border: 1px solid #c9ced6; padding: 6px; white-space: pre-wrap; }
+a { color: #0b4f9c; }
+a:focus, button:focus, input:focus, select:focus, textarea:focus { outline: 2px solid #0b4f9c; }
+button { margin: 2px 4px 2px 0; }
+@media print { #pi-side, #pi-banner, button { display: none; } #pi-main { margin-left: 0; } }

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Farm solution manifest (wsp). Fill the GUID and public key token placeholders; strong-name the assembly first.
+     The assembly goes to the GAC (DeploymentTarget GlobalAssemblyCache); farm solutions only, because
+     SPJobDefinition is not available to sandboxed solutions (Microsoft Learn, SPJobDefinition class). Not run. -->
+<Solution xmlns="http://schemas.microsoft.com/sharepoint/" SolutionId="{PI_SOLUTION_GUID}">
+  <Assemblies>
+    <Assembly Location="PropertyInsurance.SharePoint.dll" DeploymentTarget="GlobalAssemblyCache">
+      <SafeControls>
+        <SafeControl Assembly="PropertyInsurance.SharePoint, Version=1.0.0.0, Culture=neutral, PublicKeyToken={PUBLIC_KEY_TOKEN}"
+                     Namespace="PropertyInsurance.Web" TypeName="*" Safe="True" AllowRemoteDesigner="False" />
+      </SafeControls>
+    </Assembly>
+  </Assemblies>
+  <FeatureManifests>
+    <FeatureManifest Location="PIWebParts\Feature.xml" />
+    <FeatureManifest Location="PITimerJob\TimerJob.Feature.xml" />
+  </FeatureManifests>
+</Solution>

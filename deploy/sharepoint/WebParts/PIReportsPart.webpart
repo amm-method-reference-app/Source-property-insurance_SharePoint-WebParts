@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<webParts>
+  <webPart xmlns="http://schemas.microsoft.com/WebPart/v3">
+    <metaData>
+      <type name="PropertyInsurance.Web.ReportsPart, PropertyInsurance.SharePoint, Version=1.0.0.0, Culture=neutral, PublicKeyToken={PUBLIC_KEY_TOKEN}" />
+      <importErrorMessage>Cannot import this Web Part.</importErrorMessage>
+    </metaData>
+    <data>
+      <properties>
+        <property name="Title" type="string">PI - Reports</property>
+        <property name="Description" type="string">Property Insurance training system: Reports.</property>
+        <property name="ChromeType" type="chrometype">None</property>
+      </properties>
+    </data>
+  </webPart>
+</webParts>

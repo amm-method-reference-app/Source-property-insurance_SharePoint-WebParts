@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Provisions the Property Insurance web parts into the Web Part gallery of the site collection. Not run. -->
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <Module Name="PIWebParts" List="113" Url="_catalogs/wp">
+    <File Path="PISignInPart.webpart" Url="PISignInPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PINavigationPart.webpart" Url="PINavigationPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIDashboardPart.webpart" Url="PIDashboardPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIAccountPart.webpart" Url="PIAccountPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PICustomerSearchPart.webpart" Url="PICustomerSearchPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PICustomerDetailPart.webpart" Url="PICustomerDetailPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIPolicySearchPart.webpart" Url="PIPolicySearchPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIPolicyQuotePart.webpart" Url="PIPolicyQuotePart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIPolicyDetailPart.webpart" Url="PIPolicyDetailPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIClaimSearchPart.webpart" Url="PIClaimSearchPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIClaimDetailPart.webpart" Url="PIClaimDetailPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIFraudQueuePart.webpart" Url="PIFraudQueuePart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIReferralQueuePart.webpart" Url="PIReferralQueuePart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIWorksheetPart.webpart" Url="PIWorksheetPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIRatingTablesPart.webpart" Url="PIRatingTablesPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIInvoicePart.webpart" Url="PIInvoicePart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIRefundPart.webpart" Url="PIRefundPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PICommissionAgingPart.webpart" Url="PICommissionAgingPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PITreatyPart.webpart" Url="PITreatyPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIDocumentsPart.webpart" Url="PIDocumentsPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PITaskListPart.webpart" Url="PITaskListPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PINotificationPart.webpart" Url="PINotificationPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PICorrespondencePart.webpart" Url="PICorrespondencePart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIReportsPart.webpart" Url="PIReportsPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIUserAdminPart.webpart" Url="PIUserAdminPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PISettingsAdminPart.webpart" Url="PISettingsAdminPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIAuditSearchPart.webpart" Url="PIAuditSearchPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+    <File Path="PIOperationsPart.webpart" Url="PIOperationsPart.webpart" Type="GhostableInLibrary">
+      <Property Name="Group" Value="Property Insurance (training)" />
+    </File>
+  </Module>
+</Elements>
+

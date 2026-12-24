@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Site-collection feature: puts the web parts in the gallery. Not run. -->
+<Feature xmlns="http://schemas.microsoft.com/sharepoint/" Id="{PI_WEBPARTS_FEATURE_GUID}" Title="Property Insurance web parts (training)"
+         Description="Adds the Property Insurance training web parts to the Web Part gallery." Scope="Site" Version="1.0.0.0">
+  <ElementManifests>
+    <ElementManifest Location="WebParts.Elements.xml" />
+  </ElementManifests>
+</Feature>

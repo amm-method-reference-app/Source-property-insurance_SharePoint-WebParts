@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Fragment to merge into the web.config of the SharePoint web application (not a complete file; not run).
+  1) connectionStrings: copy from config\connectionStrings.template.config and fill the placeholders.
+  2) appSettings: copy from config\appSettings.template.config.
+  3) SafeControls: the farm solution manifest already registers PropertyInsurance.Web as safe; this entry is only needed
+     when the assembly is deployed by hand to the bin folder instead of the GAC.
+  Replace {PUBLIC_KEY_TOKEN} with the token of your own strong-name key. No credentials belong in this file.
+-->
+<configuration>
+  <SharePoint>
+    <SafeControls>
+      <SafeControl Assembly="PropertyInsurance.SharePoint, Version=1.0.0.0, Culture=neutral, PublicKeyToken={PUBLIC_KEY_TOKEN}"
+                   Namespace="PropertyInsurance.Web" TypeName="*" Safe="True" AllowRemoteDesigner="False" />
+    </SafeControls>
+  </SharePoint>
+  <connectionStrings>
+    <add name="PropertyInsurance"
+         connectionString="Data Source={SQL_SERVER_INSTANCE};Initial Catalog=PropertyInsuranceDemo;Integrated Security=SSPI;Connect Timeout=15;Application Name=PropertyInsurance"
+         providerName="System.Data.SqlClient" />
+  </connectionStrings>
+  <appSettings>
+    <add key="PI.PasswordIterations" value="10000" />
+    <add key="PI.MaxFailedLogins" value="5" />
+    <add key="PI.LockoutMinutes" value="15" />
+    <add key="PI.SessionMinutes" value="30" />
+    <add key="PI.MinPasswordLength" value="10" />
+    <add key="PI.DocumentFolder" value="{DOCUMENT_FOLDER}" />
+  </appSettings>
+</configuration>

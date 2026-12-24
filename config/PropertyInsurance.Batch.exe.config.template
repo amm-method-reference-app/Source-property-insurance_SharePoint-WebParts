@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Template for PropertyInsurance.Batch.exe.config. Copy next to the executable and replace the placeholders.
+  Paste the <connectionStrings> element from connectionStrings.template.config and the <appSettings> element
+  from appSettings.template.config where marked. Nothing here is a credential.
+-->
+<configuration>
+  <startup>
+    <supportedRuntime version="v2.0.50727" />
+  </startup>
+
+  <!-- PASTE <connectionStrings> from connectionStrings.template.config here -->
+
+  <!-- PASTE <appSettings> from appSettings.template.config here -->
+</configuration>
+

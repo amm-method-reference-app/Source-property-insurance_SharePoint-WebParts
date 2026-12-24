@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<webParts>
+  <webPart xmlns="http://schemas.microsoft.com/WebPart/v3">
+    <metaData>
+      <type name="PropertyInsurance.Web.WorksheetPart, PropertyInsurance.SharePoint, Version=1.0.0.0, Culture=neutral, PublicKeyToken={PUBLIC_KEY_TOKEN}" />
+      <importErrorMessage>Cannot import this Web Part.</importErrorMessage>
+    </metaData>
+    <data>
+      <properties>
+        <property name="Title" type="string">PI - Quote worksheet</property>
+        <property name="Description" type="string">Property Insurance training system: Quote worksheet.</property>
+        <property name="ChromeType" type="chrometype">None</property>
+      </properties>
+    </data>
+  </webPart>
+</webParts>

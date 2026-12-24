@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Web-application feature: installs the daily batch timer job through the feature receiver. Not run.
+     The feature is not hidden and is not activated automatically: an administrator activates it after the
+     settings file named by PI.ConfigFile exists (docs/INSTALL.md). -->
+<Feature xmlns="http://schemas.microsoft.com/sharepoint/" Id="{PI_TIMERJOB_FEATURE_GUID}" Title="Property Insurance daily batch job (training)"
+         Description="Runs expiration, renewal, fraud, reserve and payment jobs once a day at about 02:00."
+         Scope="WebApplication" Version="1.0.0.0"
+         ReceiverAssembly="PropertyInsurance.SharePoint, Version=1.0.0.0, Culture=neutral, PublicKeyToken={PUBLIC_KEY_TOKEN}"
+         ReceiverClass="PropertyInsurance.SharePoint.BatchFeatureReceiver" />
